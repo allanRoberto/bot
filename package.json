@@ -1,0 +1,17 @@
+{
+  "name": "bot-apostas-roleta",
+  "version": "2.0.0",
+  "description": "Bot automático de apostas para roleta via WebSocket",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js",
+    "help": "node bot.js --help"
+  },
+  "dependencies": {
+    "axios": "^1.11.0",
+    "axios-cookiejar-support": "^6.0.4",
+    "crypto": "^1.0.1",
+    "puppeteer": "^24.19.0",
+    "ws": "^8.16.0"
+  }
+}
